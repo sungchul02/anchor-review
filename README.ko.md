@@ -66,6 +66,16 @@ LLM 심사자가 매긴 절대 점수는 믿기 어렵지만, 논문들 사이�
 
 ## 설치
 
+```sh
+npx skills add sungchul02/anchor-review --skill anchor-review
+```
+
+[skills.sh](https://skills.sh/privacy)는 CLI를 통한 설치 건수를 집계한다. 이 수치로 실제 실행 횟수는 알 수 없다.
+
+[공개 이슈로 의견 남기기](https://github.com/sungchul02/anchor-review/issues/new) · 원고와 개인정보는 빼고 가상의 예시로 기대한 결과와 실제 결과를 알려 주세요.
+
+### Claude Code 플러그인
+
 ```text
 /plugin marketplace add sungchul02/anchor-review
 /plugin install anchor-review@anchor-review
