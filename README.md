@@ -55,6 +55,16 @@ Approximate cost: phase 1 is about 5 subagents (4 analysts + 1 synthesis) readin
 
 ## Install
 
+```sh
+npx skills add sungchul02/anchor-review --skill anchor-review
+```
+
+[skills.sh](https://skills.sh/privacy) counts CLI installs. These counts do not measure how often you run the skill.
+
+[Share feedback in a public issue](https://github.com/sungchul02/anchor-review/issues/new). Describe expected and actual results using a fictional example. Omit manuscripts, reviews and personal information.
+
+### Claude Code plugin
+
 ```text
 /plugin marketplace add sungchul02/anchor-review
 /plugin install anchor-review@anchor-review
